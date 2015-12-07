@@ -6,6 +6,9 @@ The tool features user-friendly display, viewing, and editing of pathway models.
 
 ChiBE is a Java application running on various platforms including Windows XP/Vista/7, Linux, and Mac OS X. It was built using [Chisio 2.0](http://www.cs.bilkent.edu.tr/~ivis/chisio.html) and [Eclipse GEF 3.1](http://www.eclipse.org/gef) for graph visualization, [Paxtools](http://www.biopax.org/paxtools) for accessing and manipulating BioPAX files, and [PATIKAmad](http://www3.interscience.wiley.com/journal/119815826/issue) for experiment data analysis.
 
+### [ChiBE 2.2 User's guide](http://www.cs.bilkent.edu.tr/~ivis/chibe/ChiBE-2.2.UG.pdf)
+<!--[ChiBE 2.1 User's guide](http://www.cs.bilkent.edu.tr/~ivis/chibe/ChiBE-2.1.UG.pdf)-->
+
 ## Download ##
 
 ChiBE is distributed under [Eclipse Public License](http://www.eclipse.org/org/documents/epl-v10.php).
@@ -14,29 +17,24 @@ ChiBE is distributed under [Eclipse Public License](http://www.eclipse.org/org/d
   * ChiBE 2.2 distribution for Mac OS X (see "README.TXT" for instructions): [32-bit](http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.2.0-setup-macosx-x86.zip)
   * ChiBE 2.2 distribution for Linux (see "README.TXT" for instructions): [32-bit](http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.2.0-setup-gtk-linux-x86.zip) - [64-bit](http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.2.0-setup-gtk-linux-x86_64.zip)
 
-<a href='Hidden comment: 
+<!--
 * Setup file for ChiBE 2.1 for Windows XP/Vista/7: [http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.1.4-setup-win32-win32-x86.msi 32-bit] - [http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.1.4-setup-win32-win32-x86_64.msi 64-bit]
 * ChiBE 2.1 distribution for Mac OS X (see "README.TXT" for instructions): [http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.1.4-setup-macosx-x86.zip 32-bit]
 * ChiBE 2.1 distribution for Linux (see "README.TXT" for instructions): [http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.1.4-setup-gtk-linux-x86.zip 32-bit] - [http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.1.4-setup-gtk-linux-x86_64.zip 64-bit]
-'></a>
+-->
 
-Note: ChiBE cannot run on Mac OS X with Java 1.7. This is because Apple decided to remove 32-bit support from Java 1.7. We recommend using Java 1.6 with Mac OS X. [Here](MacAndJava6.md) is how to do it.
+Note: ChiBE cannot run on Mac OS X with Java 1.7. This is because Apple decided to remove 32-bit support from Java 1.7. We recommend using Java 1.6 with Mac OS X. Read [[MacAndJava6]] for how to do it.
 
 Please contact us if you need a build for another platform.
 
-<a href='Hidden comment: 
+<!--
 Here is the [http://resources.chibe.googlecode.com/hg/chibe-latest-build-macosx-x86.zip latest build for Mac] and  (beware: this is not a release).
-'></a>
+-->
 
 Here is the [latest build for Mac](http://cbio.mskcc.org/~ozgun/chibe-latest-build-macosx-x86.zip), [latest build for Windows](http://cbio.mskcc.org/~ozgun/chibe-latest-build-windows.zip), and [latest build for Linux](http://cbio.mskcc.org/~ozgun/chibe-latest-build-linux.tar.gz) (beware: this is not a release).
 
-Please see the SetupGuide for running ChiBE from sources, and QuickStartGuide for fast examples.
+Please see the [[SetupGuide]] for running ChiBE from sources, and [[QuickStartGuide]] for fast examples.
 
-ChiBE 2.2 User's Guide can be reached [here](http://www.cs.bilkent.edu.tr/~ivis/chibe/ChiBE-2.2.UG.pdf).
-
-<a href='Hidden comment: 
-ChiBE 2.1 User"s Guide can be reached [http://www.cs.bilkent.edu.tr/~ivis/chibe/ChiBE-2.1.UG.pdf here].
-'></a>
 
 ## Highlights ##
 
