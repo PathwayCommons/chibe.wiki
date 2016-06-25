@@ -31,7 +31,7 @@ Please contact us if you need a build for another platform.
 Here is the [http://resources.chibe.googlecode.com/hg/chibe-latest-build-macosx-x86.zip latest build for Mac] and  (beware: this is not a release).
 -->
 
-Here is the [latest build for Mac](http://cbio.mskcc.org/~ozgun/chibe-latest-build-macosx-x86.zip), [latest build for Windows](http://cbio.mskcc.org/~ozgun/chibe-latest-build-windows.zip), and [latest build for Linux](http://cbio.mskcc.org/~ozgun/chibe-latest-build-linux.tar.gz) (beware: this is not a release).
+Here is the [latest build for Mac](https://raw.githubusercontent.com/PathwayAndDataAnalysis/repo/master/chibe-builds/chibe-latest-build-macosx-x86.zip), [latest build for Windows](https://raw.githubusercontent.com/PathwayAndDataAnalysis/repo/master/chibe-builds/chibe-latest-build-windows.zip), and [latest build for Linux](https://raw.githubusercontent.com/PathwayAndDataAnalysis/repo/master/chibe-builds/chibe-latest-build-linux.tar.gz) (beware: this is not a release).
 
 Please see the [[SetupGuide]] for running ChiBE from sources, and [[QuickStartGuide]] for fast examples.
 
