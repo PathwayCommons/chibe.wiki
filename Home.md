@@ -29,9 +29,9 @@ Below are the latest releases of ChiBE 2.2 for different platforms.
 * Setup file for ChiBE 2.1 for Windows XP/Vista/7: [http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.1.4-setup-win32-win32-x86.msi 32-bit] - [http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.1.4-setup-win32-win32-x86_64.msi 64-bit]
 * ChiBE 2.1 distribution for Mac OS X (see "README.TXT" for instructions): [http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.1.4-setup-macosx-x86.zip 32-bit]
 * ChiBE 2.1 distribution for Linux (see "README.TXT" for instructions): [http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.1.4-setup-gtk-linux-x86.zip 32-bit] - [http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.1.4-setup-gtk-linux-x86_64.zip 64-bit]
--->
 
 Note: ChiBE cannot run on Mac OS X with Java 1.7. This is because Apple decided to remove 32-bit support from Java 1.7 and after. We recommend using Java 1.6 with Mac OS X. Read [[MacAndJava6]] for how to do it.
+-->
 
 Please contact us if you need a build for another platform.
 
