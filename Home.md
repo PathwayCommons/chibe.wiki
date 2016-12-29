@@ -13,6 +13,14 @@ ChiBE is a Java application running on various platforms including Windows XP/Vi
 
 ChiBE is distributed under [Eclipse Public License](http://www.eclipse.org/org/documents/epl-v10.php).
 
+Below are latest builds of ChiBE.
+
+  * [Latest build for Mac](https://raw.githubusercontent.com/PathwayAndDataAnalysis/repo/master/chibe-builds/chibe-latest-build-macosx-x86.zip)
+  * [Latest build for Windows](https://raw.githubusercontent.com/PathwayAndDataAnalysis/repo/master/chibe-builds/chibe-latest-build-win64.zip)
+  * [Latest build for Linux](https://raw.githubusercontent.com/PathwayAndDataAnalysis/repo/master/chibe-builds/chibe-latest-build-linux.tar.gz)
+
+Below are the latest releases of ChiBE 2.2 for different platforms.
+
   * Setup file for ChiBE 2.2 for Windows XP/Vista/7: [32-bit](http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.2.0-setup-win32-win32-x86.msi) - [64-bit](http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.2.0-setup-win32-win32-x86_64.msi)
   * ChiBE 2.2 distribution for Mac OS X (see "README.TXT" for instructions): [32-bit](http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.2.0-setup-macosx-x86.zip)
   * ChiBE 2.2 distribution for Linux (see "README.TXT" for instructions): [32-bit](http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.2.0-setup-gtk-linux-x86.zip) - [64-bit](http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.2.0-setup-gtk-linux-x86_64.zip)
@@ -23,15 +31,13 @@ ChiBE is distributed under [Eclipse Public License](http://www.eclipse.org/org/d
 * ChiBE 2.1 distribution for Linux (see "README.TXT" for instructions): [http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.1.4-setup-gtk-linux-x86.zip 32-bit] - [http://www.cs.bilkent.edu.tr/~ivis/chibe/chibe-2.1.4-setup-gtk-linux-x86_64.zip 64-bit]
 -->
 
-Note: ChiBE cannot run on Mac OS X with Java 1.7. This is because Apple decided to remove 32-bit support from Java 1.7. We recommend using Java 1.6 with Mac OS X. Read [[MacAndJava6]] for how to do it.
+Note: ChiBE cannot run on Mac OS X with Java 1.7. This is because Apple decided to remove 32-bit support from Java 1.7 and after. We recommend using Java 1.6 with Mac OS X. Read [[MacAndJava6]] for how to do it.
 
 Please contact us if you need a build for another platform.
 
 <!--
 Here is the [http://resources.chibe.googlecode.com/hg/chibe-latest-build-macosx-x86.zip latest build for Mac] and  (beware: this is not a release).
 -->
-
-Here is the [latest build for Mac](https://raw.githubusercontent.com/PathwayAndDataAnalysis/repo/master/chibe-builds/chibe-latest-build-macosx-x86.zip), [latest build for Windows](https://raw.githubusercontent.com/PathwayAndDataAnalysis/repo/master/chibe-builds/chibe-latest-build-win64.zip), and [latest build for Linux](https://raw.githubusercontent.com/PathwayAndDataAnalysis/repo/master/chibe-builds/chibe-latest-build-linux.tar.gz) (beware: this is not a release).
 
 Please see the [[SetupGuide]] for running ChiBE from sources, and [[QuickStartGuide]] for fast examples.
 
