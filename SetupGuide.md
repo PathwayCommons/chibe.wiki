@@ -2,7 +2,7 @@
 
 If you only want to run ChiBE, then please use the install files at the main page. This page describes how to run ChiBE from the latest sources.
 
-Before starting, please make sure that you have [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html), [Mercurial](http://mercurial.selenic.com/), and [Maven 3](http://maven.apache.org/download.html) in your system.
+Before starting, please make sure that you have [JDK](http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html#jdk-6u45-oth-JPR), [Mercurial](http://mercurial.selenic.com/), and [Maven 3](http://maven.apache.org/download.html) in your system.
 
 ## Download sources ##
 
