@@ -4,7 +4,7 @@ ChiBE can act as the front-face software for Pathway Commons (PC) database. Even
 
 From menu, do "Query --> Pathway Commons (in SIF) --> Neighborhood...".
 
-
+![menu image](images/menu-to-sif-neighborhood.png "menu image xxx")
 
 
 
