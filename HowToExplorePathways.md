@@ -10,7 +10,7 @@ This will show the parameters dialog for PC SIF neighborhood query.
 
 ![query dialog image](images/neighborhood-dialog-start.png "query dialog")
 
-Enter BCL2L1 in the gene symbols box, select "Both" as the stream direction, and push the "Select interaction type" button.
+Enter BCL2L1 in the gene symbols box, select "Both" as the stream direction, and push the "Select interaction type" button. Another dialog will open.
 
 ![interaction types dialog](images/sif-type-selection-dialog-2-selected.png "interaction types dialog")
 
