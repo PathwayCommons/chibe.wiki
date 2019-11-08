@@ -34,7 +34,7 @@ brew cask install java
 
 	b. allow brew to lookup versions
 
-		brew tap caskroom/versions
+		brew tap homebrew/cask-versions
 
 	c. list java versions
 
