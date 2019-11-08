@@ -38,7 +38,7 @@ brew cask install java
 
 	c. list java versions
 
-		brew cask search java
+		brew search java
 
 	d. install java 1.6
 	
