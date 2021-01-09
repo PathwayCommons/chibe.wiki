@@ -1,4 +1,11 @@
-ChiBE Setup Instructions (MAC OS X) using jenv to manage multiple java installations, as originally prepared by Abbie Jones and Hannah Manning
+**This guide is now expired. Unfortunately, ChiBE is not compatible with Mac after the OS version 10.15 (Catalina). Please use virtual environments to run either Linux or Windows version of ChiBE on MacOS.**
+
+
+
+***
+
+
+ChiBE Setup Instructions (for MAC OS X **versions prior to Catalina**) using jenv to manage multiple java installations, as originally prepared by Abbie Jones and Hannah Manning
 
 ***
 While running ChiBE is straightforward on Linux and Windows, running on Mac requires several extra steps. This is because ChiBE depends on external libraries that cannot run on a 64 bit JVM on Mac. And unfortunately, Mac designers decided to not to support 32 bit Java execution starting from Java 7. As a result, ChiBE needs Java 6 on Mac, just to be able to do a 32 bit execution.
